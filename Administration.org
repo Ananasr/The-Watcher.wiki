@@ -11,6 +11,8 @@
 #+EXCLUDE_TAGS: noexport
 #+CREATOR: Emacs 24.5.1 (Org mode 8.3.4)
 
+This paper show how to use JADE with command line only. So, this is very useful for Administration side of JADE.
+
 * Starting JADE
 
 Open a shell, move to the ~jade~ directory and type
